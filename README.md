@@ -186,5 +186,9 @@ python -m pytest
 - O módulo `csv` é usado para aplicar corretamente o escape de vírgulas, aspas e quebras de linha.
 - Mensagens de erro e relatórios de progresso são limitados para evitar excesso de saída em bases grandes.
 
+## Licença
+
+O código está sob a [licença MIT](LICENSE).
+
 ## Autor
 [Paulo Henrique De Souza Gomes](https://www.linkedin.com/in/paulo-henrique-4a849139/)
